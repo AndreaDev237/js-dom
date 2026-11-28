@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Traccia 09 · Il carrello della frutta</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <main>
+  <p class="consegna">Traccia 09 · Il carrello della frutta. La consegna è nel README. Scrivi solo in <code>js/09-carrello.js</code>, poi salva e premi F5.</p>
+  <h1>Frutta di stagione</h1>
+  <form id="modulo-carrello">
+    <label for="campo-frutto">Frutto</label>
+    <select id="campo-frutto" name="frutto"></select>
+    <label for="campo-chili">Chili</label>
+    <input type="number" id="campo-chili" name="chili" value="1">
+    <button type="submit">Aggiungi al carrello</button>
+  </form>
+  <p id="messaggio-errore" class="errore"></p>
+  <ul id="lista-carrello"></ul>
+  <p>Totale: <strong id="totale-carrello">0.00 €</strong></p>
+  </main>
+
+  <script src="js/09-carrello.js"></script>
+</body>
+
+</html>
